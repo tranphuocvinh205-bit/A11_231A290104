@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A11_231A290104</string>
+    <string name="title">Lab A11 – Thực đơn có Menu &amp; Dialog</string>
+    <string name="toolbar_title">Lab A11 – Thực đơn</string>
+    <string name="che_do_context">Giữ lâu: Context menu (mặc định)</string>
+    <string name="che_do_bottom_sheet">Giữ lâu: BottomSheetDialog (NC4)</string>
+    <string name="huong_dan">Chạm để xem chi tiết · Giữ lâu để Sửa/Xóa · Menu ⋮ để sắp xếp</string>
+    <string name="desc_anh">Ảnh món ăn</string>
+    <string name="danh_sach_trong">Thực đơn trống — dùng nút + để thêm món</string>
+    <string name="khong_tim_thay">Không tìm thấy món phù hợp</string>
+
+    <string name="them_mon">Thêm món</string>
+    <string name="sua_mon">Sửa món</string>
+    <string name="sap_xep_ten">Sắp xếp theo tên</string>
+    <string name="sap_xep_gia">Sắp xếp theo giá</string>
+    <string name="xoa_het">Xóa tất cả</string>
+    <string name="xoa">Xóa</string>
+    <string name="luu">Lưu</string>
+    <string name="huy">Hủy</string>
+    <string name="dong">Đóng</string>
+    <string name="hoan_tac">HOÀN TÁC</string>
+    <string name="ap_dung">Áp dụng</string>
+
+    <string name="hint_ten">Tên món</string>
+    <string name="hint_mo_ta">Mô tả ngắn</string>
+    <string name="hint_gia">Giá (đồng)</string>
+
+    <string name="xac_nhan_xoa">Xác nhận xóa</string>
+    <string name="hoi_xoa">Bạn có chắc muốn xóa \"%1$s\" khỏi thực đơn?</string>
+    <string name="hoi_xoa_het">Xóa toàn bộ %1$d món trong thực đơn?</string>
+    <string name="chi_tiet_format">%1$s\n\nGiá: %2$s</string>
+
+    <string name="da_them">Đã thêm món</string>
+    <string name="da_sua">Đã cập nhật món</string>
+    <string name="da_xoa">Đã xóa %1$s</string>
+    <string name="da_xoa_het">Đã xóa toàn bộ thực đơn</string>
+    <string name="da_sap_xep_ten">Đã sắp xếp theo tên</string>
+    <string name="da_sap_xep_gia">Đã sắp xếp theo giá tăng dần</string>
+
+    <string name="err_ten">Chưa nhập tên món</string>
+    <string name="err_gia">Giá phải là số</string>
+    <string name="err_gia_duong">Giá phải lớn hơn 0</string>
+
+    <!-- NC1: SearchView trong options menu -->
+    <string name="tim_kiem">Tìm món</string>
+    <string name="hint_tim_kiem">Tìm theo tên/mô tả…</string>
+
+    <!-- NC2: lọc theo mức giá bằng setSingleChoiceItems -->
+    <string name="loc_gia">Lọc theo mức giá (NC2)</string>
+    <string name="loc_gia_tieu_de">Chọn mức giá</string>
+    <string name="muc_gia_0">Tất cả mức giá</string>
+    <string name="muc_gia_1">Dưới 30.000 đ</string>
+    <string name="muc_gia_2">30.000 đ – 45.000 đ</string>
+    <string name="muc_gia_3">Trên 45.000 đ</string>
+    <string name="da_loc_gia">Đã lọc: %1$s (%2$d món)</string>
+
+    <!-- NC4: BottomSheetDialog thay context menu -->
+    <string name="bottom_sheet_nc4">BottomSheet (NC4)</string>
+    <string name="da_bat_bottom_sheet">Đã bật BottomSheet — giữ lâu một dòng để thử</string>
+    <string name="da_tat_bottom_sheet">Đã tắt BottomSheet — dùng context menu như mặc định</string>
+    <string name="chon_thao_tac">Thao tác với món</string>
+    <string name="dong_bottom_sheet">Đóng</string>
+</resources>

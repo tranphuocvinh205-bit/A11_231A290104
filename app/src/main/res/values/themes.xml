@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.A11_231A290104" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- MaterialToolbar trong activity_main.xml đóng vai trò ActionBar để hiện options menu -->
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+
+    <style name="Theme.A11_231A290104" parent="Base.Theme.A11_231A290104" />
+</resources>

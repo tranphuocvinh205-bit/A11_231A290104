@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/menu/menu_main.xml – menu của cả màn hình -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- always: luôn hiện thành biểu tượng trên thanh tiêu đề -->
+    <item
+        android:id="@+id/action_them"
+        android:icon="@drawable/ic_them"
+        android:title="@string/them_mon"
+        app:showAsAction="always" />
+
+    <!-- NC1: SearchView nằm trên thanh tiêu đề, bấm vào mới bung ra -->
+    <item
+        android:id="@+id/action_tim_kiem"
+        android:icon="@drawable/ic_tim_kiem"
+        android:title="@string/tim_kiem"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="always|collapseActionView" />
+
+    <!-- never: nằm trong menu ba chấm -->
+    <item
+        android:id="@+id/action_sap_xep_ten"
+        android:title="@string/sap_xep_ten"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_sap_xep_gia"
+        android:title="@string/sap_xep_gia"
+        app:showAsAction="never" />
+
+    <!-- NC2: hộp thoại chọn mức giá bằng setSingleChoiceItems -->
+    <item
+        android:id="@+id/action_loc_gia"
+        android:title="@string/loc_gia"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_xoa_het"
+        android:title="@string/xoa_het"
+        app:showAsAction="never" />
+
+    <!-- NC4: bật/tắt BottomSheetDialog thay context menu -->
+    <item
+        android:id="@+id/action_bottom_sheet"
+        android:checkable="true"
+        android:title="@string/bottom_sheet_nc4"
+        app:showAsAction="never" />
+</menu>
