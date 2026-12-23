@@ -1,0 +1,52 @@
+LOGCAT MINH CHUNG - LAB A11 - TRAN PHUOC VINH - 231A290104
+Thiet bi: Android Emulator Pixel_6 (API 35), package vn.edu.vhu.ltdd.a11dialog
+Bo loc: logcat tag A11_231A290104 (muc D)
+Cac kich ban: sap xep, context menu Sua/Xoa, xac nhan xoa, Snackbar hoan tac,
+SearchView (NC1), loc gia (NC2), BottomSheetDialog (NC4), them mon + validate,
+sap xep theo ten (Collator), xoa tat ca + hoan tac.
+================================================================================
+12-21 21:22:23.032 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=5, truyVan='', mucGia=0
+12-21 21:22:23.033 15535 15535 D A11_231A290104: MainActivity onCreate: tatCa=5, hienThi=5, bottomSheet=false
+12-21 21:22:32.747 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=5, truyVan='', mucGia=0
+12-21 21:22:32.781 15535 15535 D A11_231A290104: Menu: Sắp xếp theo giá → Bánh mì thịt nguội | Trà đào cam sả | Cơm tấm sườn | Phở bò tái | Bún chả Hà Nội
+12-21 21:22:37.824 15535 15535 D A11_231A290104: onCreateContextMenu: viTri=2, tieuDe='Cơm tấm sườn'
+12-21 21:22:42.917 15535 15535 D A11_231A290104: onContextItemSelected: 'Sửa món' tại viTri=2 (Cơm tấm sườn)
+12-21 21:22:43.659 15535 15535 D A11_231A290104: Mở dialog Sửa món tại viTri=2
+12-21 21:22:52.804 15535 15535 D A11_231A290104: onCreateContextMenu: viTri=2, tieuDe='Cơm tấm sườn'
+12-21 21:22:57.880 15535 15535 D A11_231A290104: onContextItemSelected: 'Xóa' tại viTri=2 (Cơm tấm sườn)
+12-21 21:22:58.092 15535 15535 D A11_231A290104: xacNhanXoaMot: hỏi xóa viTri=2, mon='Cơm tấm sườn'
+12-21 21:23:02.634 15535 15535 D A11_231A290104: Đã xóa 'Cơm tấm sườn' tại viTri=2 (trong tatCa=2), còn 4 món
+12-21 21:23:04.289 15535 15535 D A11_231A290104: Hoàn tác: thêm lại 'Cơm tấm sườn' tại viTri=2
+12-21 21:23:08.881 15535 15535 D A11_231A290104: SearchView onQueryTextChange: ''
+12-21 21:23:08.894 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=5, truyVan='', mucGia=0
+12-21 21:23:12.192 15535 15535 D A11_231A290104: SearchView onQueryTextChange: 't'
+12-21 21:23:12.192 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=5, truyVan='t', mucGia=0
+12-21 21:23:12.567 15535 15535 D A11_231A290104: SearchView onQueryTextChange: 'tr'
+12-21 21:23:12.581 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=1, truyVan='tr', mucGia=0
+12-21 21:23:16.244 15535 15535 D A11_231A290104: SearchView onQueryTextChange: ''
+12-21 21:23:16.267 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=5, truyVan='', mucGia=0
+12-21 21:23:25.870 15535 15535 D A11_231A290104: Menu: Lọc theo mức giá (NC2)
+12-21 21:23:30.657 15535 15535 D A11_231A290104: Chọn mức giá: 3 – Trên 45.000 đ
+12-21 21:23:34.622 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=1, truyVan='', mucGia=3
+12-21 21:23:34.655 15535 15535 D A11_231A290104: Áp dụng lọc giá: mucGia=3, soMon=1
+12-21 21:23:43.582 15535 15535 D A11_231A290104: Menu: Lọc theo mức giá (NC2)
+12-21 21:23:48.036 15535 15535 D A11_231A290104: Chọn mức giá: 0 – Tất cả mức giá
+12-21 21:23:52.038 15535 15535 D A11_231A290104: locVaHienThi: tatCa=5, hienThi=5, truyVan='', mucGia=0
+12-21 21:23:52.062 15535 15535 D A11_231A290104: Áp dụng lọc giá: mucGia=0, soMon=5
+12-21 21:24:01.004 15535 15535 D A11_231A290104: Menu: BottomSheet mode = true
+12-21 21:24:05.706 15535 15535 D A11_231A290104: BottomSheet mở cho viTri=2, mon='Cơm tấm sườn'
+12-21 21:24:10.939 15535 15535 D A11_231A290104: xacNhanXoaMot: hỏi xóa viTri=2, mon='Cơm tấm sườn'
+12-21 21:24:15.281 15535 15535 D A11_231A290104: Hủy xóa: giữ nguyên Cơm tấm sườn
+12-21 21:24:24.025 15535 15535 D A11_231A290104: Menu: BottomSheet mode = false
+12-21 21:24:27.782 15535 15535 D A11_231A290104: Menu: Thêm món
+12-21 21:24:28.022 15535 15535 D A11_231A290104: Mở dialog Thêm món
+12-21 21:24:32.320 15535 15535 D A11_231A290104: Validate dialog: thiếu tên → KHÔNG đóng hộp thoại
+12-21 21:24:51.302 15535 15535 D A11_231A290104: locVaHienThi: tatCa=6, hienThi=6, truyVan='', mucGia=0
+12-21 21:24:51.385 15535 15535 D A11_231A290104: Đã thêm món: 'Trà xanh matcha', giá=35000
+12-21 21:25:01.828 15535 15535 D A11_231A290104: locVaHienThi: tatCa=6, hienThi=6, truyVan='', mucGia=0
+12-21 21:25:01.844 15535 15535 D A11_231A290104: Menu: Sắp xếp theo tên (Collator vi_VN) → Bánh mì thịt nguội | Bún chả Hà Nội | Cơm tấm sườn | Phở bò tái | Trà đào cam sả | Trà xanh matcha
+12-21 21:25:11.203 15535 15535 D A11_231A290104: xacNhanXoaHet: hỏi xóa 6 món
+12-21 21:25:15.570 15535 15535 D A11_231A290104: locVaHienThi: tatCa=0, hienThi=0, truyVan='', mucGia=0
+12-21 21:25:15.570 15535 15535 D A11_231A290104: Đã xóa hết 6 món
+12-21 21:25:17.271 15535 15535 D A11_231A290104: locVaHienThi: tatCa=6, hienThi=6, truyVan='', mucGia=0
+12-21 21:25:17.271 15535 15535 D A11_231A290104: Hoàn tác xóa hết: khôi phục 6 món
